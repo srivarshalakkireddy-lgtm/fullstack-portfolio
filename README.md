@@ -1,4 +1,4 @@
-# Portfolio Website - FLIPR Placement Task
+# Portfolio Website
 
 A full-stack portfolio application with landing page and admin panel for managing projects, clients, contacts, and newsletter subscriptions.
 
