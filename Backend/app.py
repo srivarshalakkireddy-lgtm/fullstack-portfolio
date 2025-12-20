@@ -256,7 +256,7 @@ def internal_error(error):
 # RUN SERVER
 
 if __name__ == '__main__':
-    port = int(os.getenv('PORT', 5000))
+    port = int(os.getenv('PORT', 10000))
     print(f"\n{'='*50}")
     print(f"Starting Flask Server on port {port}")
     print(f"{'='*50}\n")
